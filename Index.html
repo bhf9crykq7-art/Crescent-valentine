@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crescent 💖</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  color: #fff;
+  padding: 0 15px;
+}
+
+button {
+  font-size: 22px;
+  padding: 12px 26px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+#yes {
+  background-color: #ff2e63;
+  color: white;
+  margin-right: 20px;
+}
+
+#no {
+  background-color: #555;
+  color: white;
+  position: absolute;
+}
+
+#buttons {
+  margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>
+Crescent 💕<br><br>
+I have a very serious question 😌<br>
+Will you be my Valentine? 💘
+</h1>
+
+<div id="buttons">
+  <button id="yes" onclick="yesClicked()">YES 💖</button>
+  <button id="no">NO 💔</button>
+</div>
+
+<script>
+const noBtn = document.getElementById("no");
+
+function moveNo() {
+  noBtn.style.left = Math.random() * 70 + "vw";
+  noBtn.style.top = Math.random() * 70 + "vh";
+}
+
+noBtn.addEventListener("mouseover", moveNo);
+noBtn.addEventListener("touchstart", moveNo);
+
+function yesClicked() {
+  document.body.innerHTML = `
+    <h1 style="color:white;">
+      YAYYYY 😍💖<br><br>
+      I knew you wouldn’t escape this 😌<br><br>
+      Crescent, you just made my day ❤️<br>
+      Happy Valentine’s 💐✨
+    </h1>
+  `;
+}
+</script>
+
+</body>
+</html>
